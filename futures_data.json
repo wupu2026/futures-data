@@ -7573,18 +7573,29 @@
         "maxDrawdown": 0.006211253675055595,
         "ytdReturn": 0.19831105436184107,
         "ytdAnnualReturn": 0.19940367725088703
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.6498849647953076,
+        "dailyReturn": 0.0002484417314055395,
+        "annualReturn": 0.23324288313695893,
+        "totalCapital": 29892460.34,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.006211253675055595,
+        "ytdReturn": 0.19860876483494913,
+        "ytdAnnualReturn": 0.19915439330977042
       }
     ],
     "stats": {
-      "totalReturn": 64.95,
+      "totalReturn": 64.99,
       "maxDrawdown": 0.62,
       "sharpeRatio": 4.37,
       "volatility": 3.82,
-      "winRate": 66.91,
-      "calmarRatio": 104.56,
+      "winRate": 66.96,
+      "calmarRatio": 104.63,
       "startDate": "2024-03-18",
-      "endDate": "2026-12-29",
-      "latestNav": 1.6495
+      "endDate": "2026-12-30",
+      "latestNav": 1.6499
     }
   },
   "建瓴（国君）": {
@@ -9573,18 +9584,29 @@
         "maxDrawdown": 0.09878746938401994,
         "ytdReturn": 0.16402145932406165,
         "ytdAnnualReturn": 0.2259163496350283
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.1699348869653983,
+        "dailyReturn": 0.005080170639440362,
+        "annualReturn": 0.2331813298585352,
+        "totalCapital": 18592013.26,
+        "drawdown": -0.028153065730706972,
+        "maxDrawdown": 0.09878746938401994,
+        "ytdReturn": 0.16993488696539827,
+        "ytdAnnualReturn": 0.2331813298585352
       }
     ],
     "stats": {
-      "totalReturn": 16.4,
+      "totalReturn": 16.99,
       "maxDrawdown": 9.88,
-      "sharpeRatio": 1.4,
-      "volatility": 14.51,
-      "winRate": 51.67,
-      "calmarRatio": 1.66,
+      "sharpeRatio": 1.44,
+      "volatility": 14.47,
+      "winRate": 51.93,
+      "calmarRatio": 1.72,
       "startDate": "2026-04-08",
-      "endDate": "2026-12-29",
-      "latestNav": 1.164
+      "endDate": "2026-12-30",
+      "latestNav": 1.1699
     }
   },
   "青云二号": {
@@ -13419,7 +13441,9 @@
         "drawdown": -0.19258055781207695,
         "maxDrawdown": 0.19258055781207695,
         "ytdReturn": 0.229101401483924,
-        "ytdAnnualReturn": 0.25417024784690656
+        "ytdAnnualReturn": 0.25417024784690656,
+        "deposit": 13000000.0,
+        "withdrawal": 100000000.0
       },
       {
         "date": "2026-11-26",
@@ -13430,7 +13454,8 @@
         "drawdown": -0.19371784457080976,
         "maxDrawdown": 0.19371784457080976,
         "ytdReturn": 0.22737015663643842,
-        "ytdAnnualReturn": 0.251485173249394
+        "ytdAnnualReturn": 0.251485173249394,
+        "withdrawal": 80000000.0
       },
       {
         "date": "2026-11-27",
@@ -13485,7 +13510,8 @@
         "drawdown": -0.04565393988627131,
         "maxDrawdown": 0.19371784457080976,
         "ytdReturn": 0.45276174773289357,
-        "ytdAnnualReturn": 0.4903799344881488
+        "ytdAnnualReturn": 0.4903799344881488,
+        "deposit": 9000000.0
       },
       {
         "date": "2026-12-04",
@@ -13650,7 +13676,8 @@
         "drawdown": -0.11302464121310596,
         "maxDrawdown": 0.19371784457080976,
         "ytdReturn": 0.35020610057708146,
-        "ytdAnnualReturn": 0.35705370589562774
+        "ytdAnnualReturn": 0.35705370589562774,
+        "withdrawal": 80000000.0
       },
       {
         "date": "2026-12-25",
@@ -13661,7 +13688,8 @@
         "drawdown": -0.14681830490116443,
         "maxDrawdown": 0.19371784457080976,
         "ytdReturn": 0.29876339653751016,
-        "ytdAnnualReturn": 0.3037566566467722
+        "ytdAnnualReturn": 0.3037566566467722,
+        "withdrawal": 20000000.0
       },
       {
         "date": "2026-12-28",
@@ -13684,18 +13712,30 @@
         "maxDrawdown": 0.19371784457080976,
         "ytdReturn": 0.29521846661170636,
         "ytdAnnualReturn": 0.2968450146371152
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.5285,
+        "dailyReturn": -0.027114760358984132,
+        "annualReturn": 0.35265539305301646,
+        "totalCapital": 386672119.68,
+        "drawdown": -0.17221770917952883,
+        "maxDrawdown": 0.19371784457080976,
+        "ytdReturn": 0.26009892827699904,
+        "ytdAnnualReturn": 0.26081348577226554,
+        "withdrawal": 120000000.0
       }
     ],
     "stats": {
-      "totalReturn": 57.11,
+      "totalReturn": 52.85,
       "maxDrawdown": 19.37,
-      "sharpeRatio": 1.09,
-      "volatility": 31.07,
-      "winRate": 54.92,
-      "calmarRatio": 2.95,
+      "sharpeRatio": 1.03,
+      "volatility": 31.12,
+      "winRate": 54.77,
+      "calmarRatio": 2.73,
       "startDate": "2025-07-01",
-      "endDate": "2026-12-29",
-      "latestNav": 1.5711
+      "endDate": "2026-12-30",
+      "latestNav": 1.5285
     }
   },
   "青云一号": {
@@ -17842,18 +17882,29 @@
         "maxDrawdown": 0.009233022581604855,
         "ytdReturn": 0.07041137361122929,
         "ytdAnnualReturn": 0.23153289520809628
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.0709376115149305,
+        "dailyReturn": 0.0004916221152675628,
+        "annualReturn": 0.04673687401254446,
+        "totalCapital": 133647844.03,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.009233022581604855,
+        "ytdReturn": 0.0709376115149305,
+        "ytdAnnualReturn": 0.2311806089549074
       }
     ],
     "stats": {
-      "totalReturn": 7.04,
+      "totalReturn": 7.09,
       "maxDrawdown": 7.78,
       "sharpeRatio": 2.72,
-      "volatility": 12.02,
-      "winRate": 68.63,
+      "volatility": 12.0,
+      "winRate": 68.72,
       "calmarRatio": 0.91,
       "startDate": "2025-06-24",
-      "endDate": "2026-12-29",
-      "latestNav": 1.0704
+      "endDate": "2026-12-30",
+      "latestNav": 1.0709
     }
   },
   "建瓴二号（3892）": {
@@ -20511,18 +20562,29 @@
         "maxDrawdown": 0.015171482670250591,
         "ytdReturn": 0.25938143919307777,
         "ytdAnnualReturn": 0.26668795860696726
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.2582997978450323,
+        "dailyReturn": -0.0008588671504786404,
+        "annualReturn": 0.2648298489141483,
+        "totalCapital": 122508985.43,
+        "drawdown": -0.0008588671504786705,
+        "maxDrawdown": 0.015171482670250591,
+        "ytdReturn": 0.2582997978450323,
+        "ytdAnnualReturn": 0.2648298489141483
       }
     ],
     "stats": {
-      "totalReturn": 25.94,
+      "totalReturn": 25.83,
       "maxDrawdown": 1.52,
-      "sharpeRatio": 6.13,
+      "sharpeRatio": 6.08,
       "volatility": 3.69,
-      "winRate": 67.51,
-      "calmarRatio": 17.1,
+      "winRate": 67.23,
+      "calmarRatio": 17.03,
       "startDate": "2026-01-08",
-      "endDate": "2026-12-29",
-      "latestNav": 1.2594
+      "endDate": "2026-12-30",
+      "latestNav": 1.2583
     }
   },
   "建瓴九号": {
@@ -27062,18 +27124,29 @@
         "maxDrawdown": 0.02415205692369604,
         "ytdReturn": 0.5619661867932384,
         "ytdAnnualReturn": 0.5650624192273609
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 2.0536350233766227,
+        "dailyReturn": -0.0011580980853978407,
+        "annualReturn": 0.4316237750083808,
+        "totalCapital": 41112171.23,
+        "drawdown": -0.006541781068106323,
+        "maxDrawdown": 0.02415205692369604,
+        "ytdReturn": 0.560157276742857,
+        "ytdAnnualReturn": 0.5616961703602824
       }
     ],
     "stats": {
-      "totalReturn": 105.6,
+      "totalReturn": 105.36,
       "maxDrawdown": 2.42,
-      "sharpeRatio": 3.97,
-      "volatility": 7.28,
-      "winRate": 65.26,
-      "calmarRatio": 43.72,
+      "sharpeRatio": 3.96,
+      "volatility": 7.27,
+      "winRate": 65.15,
+      "calmarRatio": 43.63,
       "startDate": "2024-07-22",
-      "endDate": "2026-12-29",
-      "latestNav": 2.056
+      "endDate": "2026-12-30",
+      "latestNav": 2.0536
     }
   },
   "高山一号": {
@@ -34063,18 +34136,29 @@
         "maxDrawdown": 0.17459438289344753,
         "ytdReturn": 0.22406378914818087,
         "ytdAnnualReturn": 0.22529830038315707
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.2287577875839935,
+        "dailyReturn": -0.005808887598024931,
+        "annualReturn": 0.11689088580974456,
+        "totalCapital": 7878633.032087999,
+        "drawdown": -0.0584082156611041,
+        "maxDrawdown": 0.17459438289344753,
+        "ytdReturn": 0.2169533401842066,
+        "ytdAnnualReturn": 0.2175493658440533
       }
     ],
     "stats": {
-      "totalReturn": 23.59,
+      "totalReturn": 22.88,
       "maxDrawdown": 82.34,
       "sharpeRatio": 0.57,
-      "volatility": 157.69,
-      "winRate": 59.37,
-      "calmarRatio": 0.29,
+      "volatility": 157.57,
+      "winRate": 59.28,
+      "calmarRatio": 0.28,
       "startDate": "2024-05-22",
-      "endDate": "2026-12-29",
-      "latestNav": 1.2359
+      "endDate": "2026-12-30",
+      "latestNav": 1.2288
     }
   },
   "炬光一号": {
@@ -34916,18 +35000,29 @@
         "maxDrawdown": 0.22756593451457496,
         "ytdReturn": 0.014697060587882359,
         "ytdAnnualReturn": 0.02566711538075149
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.0114,
+        "dailyReturn": -0.003448615627155224,
+        "annualReturn": 0.01946277411184447,
+        "totalCapital": null,
+        "drawdown": -0.17416510165754862,
+        "maxDrawdown": 0.22756593451457496,
+        "ytdReturn": 0.011197760447910517,
+        "ytdAnnualReturn": 0.01946277411184447
       }
     ],
     "stats": {
-      "totalReturn": 1.49,
+      "totalReturn": 1.14,
       "maxDrawdown": 22.76,
-      "sharpeRatio": 0.28,
-      "volatility": 43.4,
-      "winRate": 46.05,
-      "calmarRatio": 0.07,
+      "sharpeRatio": 0.25,
+      "volatility": 43.13,
+      "winRate": 45.45,
+      "calmarRatio": 0.05,
       "startDate": "2026-06-03",
-      "endDate": "2026-12-29",
-      "latestNav": 1.0149
+      "endDate": "2026-12-30",
+      "latestNav": 1.0114
     }
   },
   "卜（中信5057）": {
@@ -41470,18 +41565,29 @@
         "maxDrawdown": 0.07924332996009309,
         "ytdReturn": 0.41779001763040835,
         "ytdAnnualReturn": 0.4200918910057825
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.7004470388160762,
+        "dailyReturn": 0.008123490270347443,
+        "annualReturn": 0.28693958380232076,
+        "totalCapital": 3258762.62,
+        "drawdown": -0.043745177937755564,
+        "maxDrawdown": 0.07924332996009309,
+        "ytdReturn": 0.4293074210440247,
+        "ytdAnnualReturn": 0.4304868370359039
       }
     ],
     "stats": {
-      "totalReturn": 68.67,
+      "totalReturn": 70.04,
       "maxDrawdown": 7.92,
-      "sharpeRatio": 1.58,
+      "sharpeRatio": 1.6,
       "volatility": 13.37,
-      "winRate": 53.79,
-      "calmarRatio": 8.67,
+      "winRate": 53.87,
+      "calmarRatio": 8.84,
       "startDate": "2024-07-22",
-      "endDate": "2026-12-29",
-      "latestNav": 1.6867
+      "endDate": "2026-12-30",
+      "latestNav": 1.7004
     }
   },
   "杨(海通2900)": {
@@ -42292,18 +42398,29 @@
         "maxDrawdown": 0.06404839275445817,
         "ytdReturn": 1.0097629758212734,
         "ytdAnnualReturn": 3.3505771470433166
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.9647835347703688,
+        "dailyReturn": -0.022380470529129975,
+        "annualReturn": 3.17248639811878,
+        "totalCapital": 6039280.17,
+        "drawdown": -0.022380470529129948,
+        "maxDrawdown": 0.06404839275445817,
+        "ytdReturn": 0.9647835347703688,
+        "ytdAnnualReturn": 3.17248639811878
       }
     ],
     "stats": {
-      "totalReturn": 100.98,
+      "totalReturn": 96.48,
       "maxDrawdown": 6.4,
-      "sharpeRatio": 6.42,
-      "volatility": 38.53,
-      "winRate": 67.12,
-      "calmarRatio": 15.77,
+      "sharpeRatio": 6.11,
+      "volatility": 38.73,
+      "winRate": 66.22,
+      "calmarRatio": 15.06,
       "startDate": "2026-09-10",
-      "endDate": "2026-12-29",
-      "latestNav": 2.0098
+      "endDate": "2026-12-30",
+      "latestNav": 1.9648
     }
   },
   "郭晓腼(6389)": {
@@ -42684,18 +42801,29 @@
         "maxDrawdown": 0.03339787674177974,
         "ytdReturn": 0.12425273148744376,
         "ytdAnnualReturn": 0.9649414253812122
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.1321740811332905,
+        "dailyReturn": 0.007045879831100287,
+        "annualReturn": 1.0050737419510636,
+        "totalCapital": 8791331.74,
+        "drawdown": -0.015208356232011444,
+        "maxDrawdown": 0.03339787674177974,
+        "ytdReturn": 0.13217408113329054,
+        "ytdAnnualReturn": 1.0050737419510636
       }
     ],
     "stats": {
-      "totalReturn": 12.43,
+      "totalReturn": 13.22,
       "maxDrawdown": 3.34,
-      "sharpeRatio": 3.37,
-      "volatility": 26.23,
-      "winRate": 44.12,
-      "calmarRatio": 3.72,
+      "sharpeRatio": 3.51,
+      "volatility": 25.86,
+      "winRate": 45.71,
+      "calmarRatio": 3.96,
       "startDate": "2026-11-12",
-      "endDate": "2026-12-29",
-      "latestNav": 1.1243
+      "endDate": "2026-12-30",
+      "latestNav": 1.1322
     }
   },
   "卜+郭+杨海通": {
@@ -44801,18 +44929,29 @@
         "maxDrawdown": 0.053171617699799056,
         "ytdReturn": 0.865032659113594,
         "ytdAnnualReturn": 1.1276318592016492
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.8598418163721884,
+        "dailyReturn": -0.002783244956081714,
+        "annualReturn": 1.1168763806969708,
+        "totalCapital": 18089374.53,
+        "drawdown": -0.002783244956081732,
+        "maxDrawdown": 0.053171617699799056,
+        "ytdReturn": 0.8598418163721884,
+        "ytdAnnualReturn": 1.1168763806969708
       }
     ],
     "stats": {
-      "totalReturn": 86.5,
+      "totalReturn": 85.98,
       "maxDrawdown": 5.32,
-      "sharpeRatio": 5.03,
-      "volatility": 16.33,
-      "winRate": 60.53,
-      "calmarRatio": 16.27,
+      "sharpeRatio": 4.99,
+      "volatility": 16.31,
+      "winRate": 60.21,
+      "calmarRatio": 16.17,
       "startDate": "2026-03-24",
-      "endDate": "2026-12-29",
-      "latestNav": 1.865
+      "endDate": "2026-12-30",
+      "latestNav": 1.8598
     }
   },
   "金牛八（中信）": {
@@ -46814,18 +46953,29 @@
         "maxDrawdown": 0.12885908028450643,
         "ytdReturn": 0.31204656568073275,
         "ytdAnnualReturn": 0.4281841972686746
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.3170862422503076,
+        "dailyReturn": 0.003841080569392806,
+        "annualReturn": 0.4334699566343156,
+        "totalCapital": 14819535.36,
+        "drawdown": -0.05299483714044173,
+        "maxDrawdown": 0.12885908028450643,
+        "ytdReturn": 0.31708624225030757,
+        "ytdAnnualReturn": 0.4334699566343156
       }
     ],
     "stats": {
-      "totalReturn": 31.2,
+      "totalReturn": 31.71,
       "maxDrawdown": 12.89,
-      "sharpeRatio": 1.54,
-      "volatility": 25.3,
-      "winRate": 55.8,
-      "calmarRatio": 2.42,
+      "sharpeRatio": 1.56,
+      "volatility": 25.24,
+      "winRate": 56.04,
+      "calmarRatio": 2.46,
       "startDate": "2026-04-07",
-      "endDate": "2026-12-29",
-      "latestNav": 1.312
+      "endDate": "2026-12-30",
+      "latestNav": 1.3171
     }
   },
   "建瓴六号(6199)(结)": {
@@ -58188,18 +58338,29 @@
         "maxDrawdown": 0.032571032571032665,
         "ytdReturn": 0.8178861788617888,
         "ytdAnnualReturn": 0.8223924388004212
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 2.239,
+        "dailyReturn": 0.0013416815742395658,
+        "annualReturn": 0.9267110655737704,
+        "totalCapital": null,
+        "drawdown": -0.003560302625723155,
+        "maxDrawdown": 0.032571032571032665,
+        "ytdReturn": 0.8203252032520324,
+        "ytdAnnualReturn": 0.8225788439203072
       }
     ],
     "stats": {
-      "totalReturn": 123.6,
+      "totalReturn": 123.9,
       "maxDrawdown": 3.26,
       "sharpeRatio": 6.28,
-      "volatility": 9.76,
-      "winRate": 62.23,
-      "calmarRatio": 37.95,
+      "volatility": 9.75,
+      "winRate": 62.35,
+      "calmarRatio": 38.04,
       "startDate": "2025-08-29",
-      "endDate": "2026-12-29",
-      "latestNav": 2.236
+      "endDate": "2026-12-30",
+      "latestNav": 2.239
     }
   },
   "龙壹盛千合": {
@@ -60910,18 +61071,29 @@
         "maxDrawdown": 0.004300478601650837,
         "ytdReturn": 0.41563537579233323,
         "ytdAnnualReturn": 0.41001868152486926
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.878,
+        "dailyReturn": 0.0010660980810234552,
+        "annualReturn": 0.4103983083873624,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.004300478601650837,
+        "ytdReturn": 0.41714458194989434,
+        "ytdAnnualReturn": 0.4103983083873624
       }
     ],
     "stats": {
-      "totalReturn": 87.6,
+      "totalReturn": 87.8,
       "maxDrawdown": 0.43,
-      "sharpeRatio": 12.21,
-      "volatility": 2.76,
-      "winRate": 85.77,
-      "calmarRatio": 203.7,
+      "sharpeRatio": 12.22,
+      "volatility": 2.75,
+      "winRate": 85.83,
+      "calmarRatio": 204.16,
       "startDate": "2025-12-24",
-      "endDate": "2026-12-29",
-      "latestNav": 1.876
+      "endDate": "2026-12-30",
+      "latestNav": 1.878
     }
   },
   "龙壹盛风华永晟": {
@@ -63643,18 +63815,29 @@
         "maxDrawdown": 0.003294192657138373,
         "ytdReturn": 0.38705946387263573,
         "ytdAnnualReturn": 0.38079974208493816
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 2.0433,
+        "dailyReturn": 0.00225633982439787,
+        "annualReturn": 0.38284687259037503,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.003294192657138373,
+        "ytdReturn": 0.3901891413797795,
+        "ytdAnnualReturn": 0.38284687259037503
       }
     ],
     "stats": {
-      "totalReturn": 103.87,
+      "totalReturn": 104.33,
       "maxDrawdown": 0.33,
-      "sharpeRatio": 11.74,
-      "volatility": 2.68,
-      "winRate": 83.4,
-      "calmarRatio": 315.31,
+      "sharpeRatio": 11.79,
+      "volatility": 2.67,
+      "winRate": 83.47,
+      "calmarRatio": 316.71,
       "startDate": "2025-12-23",
-      "endDate": "2026-12-29",
-      "latestNav": 2.0387
+      "endDate": "2026-12-30",
+      "latestNav": 2.0433
     }
   },
   "国标北极星": {
@@ -66376,18 +66559,29 @@
         "maxDrawdown": 0.0026483050847457834,
         "ytdReturn": 0.37092976045472986,
         "ytdAnnualReturn": 0.3649308964042491
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.6913,
+        "dailyReturn": 0.001776935378783459,
+        "annualReturn": 0.36634011324593224,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.0026483050847457834,
+        "ytdReturn": 0.37336581404790903,
+        "ytdAnnualReturn": 0.36634011324593224
       }
     ],
     "stats": {
-      "totalReturn": 68.83,
+      "totalReturn": 69.13,
       "maxDrawdown": 0.26,
-      "sharpeRatio": 12.36,
-      "volatility": 2.45,
-      "winRate": 82.59,
-      "calmarRatio": 259.9,
+      "sharpeRatio": 12.4,
+      "volatility": 2.44,
+      "winRate": 82.66,
+      "calmarRatio": 261.03,
       "startDate": "2025-12-23",
-      "endDate": "2026-12-29",
-      "latestNav": 1.6883
+      "endDate": "2026-12-30",
+      "latestNav": 1.6913
     }
   },
   "国标嘉润": {
@@ -68836,18 +69030,29 @@
         "maxDrawdown": 0.007132995858260549,
         "ytdReturn": 0.3557999999999999,
         "ytdAnnualReturn": 0.38882335329341305
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.3578,
+        "dailyReturn": 0.0014751438265230873,
+        "annualReturn": 0.389841791044776,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.007132995858260549,
+        "ytdReturn": 0.3577999999999999,
+        "ytdAnnualReturn": 0.389841791044776
       }
     ],
     "stats": {
-      "totalReturn": 35.58,
+      "totalReturn": 35.78,
       "maxDrawdown": 0.71,
-      "sharpeRatio": 10.4,
-      "volatility": 3.14,
-      "winRate": 70.72,
-      "calmarRatio": 49.88,
+      "sharpeRatio": 10.43,
+      "volatility": 3.13,
+      "winRate": 70.85,
+      "calmarRatio": 50.16,
       "startDate": "2026-01-29",
-      "endDate": "2026-12-29",
-      "latestNav": 1.3558
+      "endDate": "2026-12-30",
+      "latestNav": 1.3578
     }
   },
   "富犇前景套利一号": {
@@ -70480,18 +70685,29 @@
         "maxDrawdown": 0.029777392309916273,
         "ytdReturn": 0.27114282372207277,
         "ytdAnnualReturn": 0.4581811604562804
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 2.1667,
+        "dailyReturn": -0.003082727523695559,
+        "annualReturn": 0.449478554906845,
+        "totalCapital": null,
+        "drawdown": -0.0030827275236955387,
+        "maxDrawdown": 0.029777392309916273,
+        "ytdReturn": 0.26722423675283663,
+        "ytdAnnualReturn": 0.449478554906845
       }
     ],
     "stats": {
-      "totalReturn": 117.34,
+      "totalReturn": 116.67,
       "maxDrawdown": 2.98,
-      "sharpeRatio": 5.46,
+      "sharpeRatio": 5.35,
       "volatility": 7.17,
-      "winRate": 68.92,
-      "calmarRatio": 39.41,
+      "winRate": 68.46,
+      "calmarRatio": 39.18,
       "startDate": "2026-05-27",
-      "endDate": "2026-12-29",
-      "latestNav": 2.1734
+      "endDate": "2026-12-30",
+      "latestNav": 2.1667
     }
   },
   "哈希恒盈": {
@@ -70939,18 +71155,29 @@
         "maxDrawdown": 0.015587404540223893,
         "ytdReturn": 0.061887848455494554,
         "ytdAnnualReturn": 0.41071026702282754
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 0.9892,
+        "dailyReturn": 0.002635313196837559,
+        "annualReturn": 0.44184092030594596,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.015587404540223893,
+        "ytdReturn": 0.06468625551609077,
+        "ytdAnnualReturn": 0.4216157725602344
       }
     ],
     "stats": {
-      "totalReturn": -1.34,
+      "totalReturn": -1.08,
       "maxDrawdown": 1.56,
-      "sharpeRatio": 8.92,
-      "volatility": 4.24,
-      "winRate": 82.5,
-      "calmarRatio": -0.86,
+      "sharpeRatio": 9.17,
+      "volatility": 4.19,
+      "winRate": 82.93,
+      "calmarRatio": -0.69,
       "startDate": "2026-11-04",
-      "endDate": "2026-12-29",
-      "latestNav": 0.9866
+      "endDate": "2026-12-30",
+      "latestNav": 0.9892
     }
   },
   "国盛祥隆": {
@@ -71352,17 +71579,28 @@
         "maxDrawdown": 9.995002498752736e-05,
         "ytdReturn": 0.0007999999999999119,
         "ytdAnnualReturn": 0.005959183673468731
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.0008,
+        "dailyReturn": 0.0,
+        "annualReturn": 0.005839999999999357,
+        "totalCapital": null,
+        "drawdown": -9.991008092713471e-05,
+        "maxDrawdown": 9.995002498752736e-05,
+        "ytdReturn": 0.0007999999999999119,
+        "ytdAnnualReturn": 0.005839999999999357
       }
     ],
     "stats": {
       "totalReturn": 0.08,
       "maxDrawdown": 0.01,
-      "sharpeRatio": -9.91,
-      "volatility": 0.15,
-      "winRate": 16.67,
+      "sharpeRatio": -10.14,
+      "volatility": 0.14,
+      "winRate": 16.22,
       "calmarRatio": 8.0,
       "startDate": "2026-11-10",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "latestNav": 1.0008
     }
   },
@@ -73823,18 +74061,29 @@
         "maxDrawdown": 0.007835424766016952,
         "ytdReturn": 0.2758646682397503,
         "ytdAnnualReturn": 0.30420122026437724
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.2804415674688003,
+        "dailyReturn": 0.0035872920874629706,
+        "annualReturn": 0.3083167835123859,
+        "totalCapital": 25372392.18,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.007835424766016952,
+        "ytdReturn": 0.28044156746880033,
+        "ytdAnnualReturn": 0.3083167835123859
       }
     ],
     "stats": {
-      "totalReturn": 27.59,
+      "totalReturn": 28.04,
       "maxDrawdown": 0.78,
-      "sharpeRatio": 7.6,
+      "sharpeRatio": 7.68,
       "volatility": 3.4,
-      "winRate": 74.21,
-      "calmarRatio": 35.21,
+      "winRate": 74.32,
+      "calmarRatio": 35.79,
       "startDate": "2026-02-01",
-      "endDate": "2026-12-29",
-      "latestNav": 1.2759
+      "endDate": "2026-12-30",
+      "latestNav": 1.2804
     }
   },
   "曹磊（中泰）": {
@@ -76198,18 +76447,29 @@
         "maxDrawdown": 0.006278611820489388,
         "ytdReturn": 0.09326884589659645,
         "ytdAnnualReturn": 0.10572400233620405
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.093239859381556,
+        "dailyReturn": -2.6513620276713664e-05,
+        "annualReturn": 0.10536392778411126,
+        "totalCapital": 5129303.08,
+        "drawdown": -0.00018115163643761534,
+        "maxDrawdown": 0.006278611820489388,
+        "ytdReturn": 0.09323985938155599,
+        "ytdAnnualReturn": 0.10536392778411126
       }
     ],
     "stats": {
-      "totalReturn": 9.33,
+      "totalReturn": 9.32,
       "maxDrawdown": 0.63,
-      "sharpeRatio": 4.27,
-      "volatility": 2.0,
-      "winRate": 64.02,
-      "calmarRatio": 14.86,
+      "sharpeRatio": 4.25,
+      "volatility": 1.99,
+      "winRate": 63.72,
+      "calmarRatio": 14.85,
       "startDate": "2026-02-10",
-      "endDate": "2026-12-29",
-      "latestNav": 1.0933
+      "endDate": "2026-12-30",
+      "latestNav": 1.0932
     }
   },
   "杨莞姣（银河-国君2211）": {
@@ -78710,18 +78970,29 @@
         "ytdAnnualReturn": 0.28395836192049223,
         "deposit": 23053.92,
         "purpose": "税费返还"
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.2611279534890898,
+        "dailyReturn": 0.000403480262965336,
+        "annualReturn": 0.28366578280808863,
+        "totalCapital": 5215840.7,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.012194996505205391,
+        "ytdReturn": 0.2611279534890898,
+        "ytdAnnualReturn": 0.28366578280808863
       }
     ],
     "stats": {
-      "totalReturn": 26.06,
+      "totalReturn": 26.11,
       "maxDrawdown": 1.22,
       "sharpeRatio": 3.32,
-      "volatility": 7.36,
-      "winRate": 60.99,
-      "calmarRatio": 21.37,
+      "volatility": 7.35,
+      "winRate": 61.16,
+      "calmarRatio": 21.41,
       "startDate": "2026-01-28",
-      "endDate": "2026-12-29",
-      "latestNav": 1.2606
+      "endDate": "2026-12-30",
+      "latestNav": 1.2611
     }
   },
   "周承泽（银河）": {
@@ -81174,18 +81445,29 @@
         "maxDrawdown": 0.005782654318947422,
         "ytdReturn": 0.36744645879937843,
         "ytdAnnualReturn": 0.40641805291446403
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.3730957693004555,
+        "dailyReturn": 0.004131284603301541,
+        "annualReturn": 0.41141980602618206,
+        "totalCapital": 5644190.17,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.005782654318947422,
+        "ytdReturn": 0.3730957693004555,
+        "ytdAnnualReturn": 0.41141980602618206
       }
     ],
     "stats": {
-      "totalReturn": 36.74,
+      "totalReturn": 37.31,
       "maxDrawdown": 0.58,
-      "sharpeRatio": 2.9,
-      "volatility": 11.91,
-      "winRate": 59.55,
-      "calmarRatio": 63.54,
+      "sharpeRatio": 2.93,
+      "volatility": 11.88,
+      "winRate": 59.73,
+      "calmarRatio": 64.52,
       "startDate": "2026-02-02",
-      "endDate": "2026-12-29",
-      "latestNav": 1.3674
+      "endDate": "2026-12-30",
+      "latestNav": 1.3731
     }
   },
   "点宝3号": {
@@ -83678,18 +83960,29 @@
         "maxDrawdown": 0.0205295695789105,
         "ytdReturn": 0.6748370781052426,
         "ytdAnnualReturn": 0.724457451495334
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.7224,
+        "dailyReturn": 0.0002903769092281462,
+        "annualReturn": 0.7228535056410466,
+        "totalCapital": null,
+        "drawdown": -0.001507246376811655,
+        "maxDrawdown": 0.0205295695789105,
+        "ytdReturn": 0.6753234121194436,
+        "ytdAnnualReturn": 0.7228535056410466
       }
     ],
     "stats": {
-      "totalReturn": 72.19,
+      "totalReturn": 72.24,
       "maxDrawdown": 2.05,
-      "sharpeRatio": 6.15,
-      "volatility": 9.11,
-      "winRate": 63.27,
-      "calmarRatio": 35.16,
+      "sharpeRatio": 6.14,
+      "volatility": 9.09,
+      "winRate": 63.44,
+      "calmarRatio": 35.19,
       "startDate": "2026-01-23",
-      "endDate": "2026-12-29",
-      "latestNav": 1.7219
+      "endDate": "2026-12-30",
+      "latestNav": 1.7224
     }
   },
   "哲石久安": {
@@ -86127,18 +86420,29 @@
         "maxDrawdown": 0.0024390243902437936,
         "ytdReturn": 0.3680000000000001,
         "ytdAnnualReturn": 0.4033633633633635
+      },
+      {
+        "date": "2026-12-30",
+        "nav": 1.37,
+        "dailyReturn": 0.0014619883040935685,
+        "annualReturn": 0.40434131736526957,
+        "totalCapital": null,
+        "drawdown": 0.0,
+        "maxDrawdown": 0.0024390243902437936,
+        "ytdReturn": 0.3700000000000001,
+        "ytdAnnualReturn": 0.40434131736526957
       }
     ],
     "stats": {
-      "totalReturn": 36.8,
+      "totalReturn": 37.0,
       "maxDrawdown": 0.24,
-      "sharpeRatio": 9.65,
-      "volatility": 3.51,
-      "winRate": 64.71,
-      "calmarRatio": 150.88,
+      "sharpeRatio": 9.67,
+      "volatility": 3.5,
+      "winRate": 64.86,
+      "calmarRatio": 151.7,
       "startDate": "2026-01-30",
-      "endDate": "2026-12-29",
-      "latestNav": 1.368
+      "endDate": "2026-12-30",
+      "latestNav": 1.37
     }
   },
   "量子观澜1号": {
@@ -93182,8 +93486,8 @@
       "latestNav": 46.8512
     }
   },
-  "建瓴二号（7060）": {
-    "name": "建瓴二号（7060）",
+  "建瓴二号（7060）(结)": {
+    "name": "建瓴二号（7060）(结)",
     "data": [
       {
         "date": "2025-04-07",
@@ -95273,8 +95577,8 @@
       "latestNav": 1.385
     }
   },
-  "泰来一号（国君0857）": {
-    "name": "泰来一号（国君0857）",
+  "泰来一号(国君0857)(结）": {
+    "name": "泰来一号(国君0857)(结）",
     "data": [
       {
         "date": "2025-06-10",
